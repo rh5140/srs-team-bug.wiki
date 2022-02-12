@@ -1,18 +1,18 @@
 # Naming
-|        Type        | Access Level       | Static | Convention, notes                                            |
-|:------------------:|:------------------:|:------:|--------------------------------------------------------------|
-| Class, struct      | Any                |        | PascalCase                                                   |
-| Enum               | Any                |        | PascalCase, not plural                                       |
-| Template Parameter |                    |        | T, U, V, ...<br/> TPascalCase                                |
-| Interface          | Any                |        | IPascalCase                                                  |
-| Method             | Any                | Any    | PascalCase <br> Prefix if boolean (eg. HasName, IsCat, etc.) |
-| Delegate           | Any                | Any    | PascalCase                                                   |
-| Event              | Any                | Any    | PascalCaseEvent                                              |
-| Field, property    | Public             | Any    | camelCase                                                    |
-| Field, property    | Private, Protected | Any    | _camelCase, camelCase                                        |
-| Constant, readonly | Any                | Any    | PascalCase                                                   |
-| Local Variable     |                    | Any    | camelCase                                                    |
-| Parameter          |                    | Any    | camelCase                                                    |
+|        Type        | Access Level       | Static | Convention, notes                                                      |
+|:------------------:|:------------------:|:------:|------------------------------------------------------------------------|
+| Class, struct      | Any                |        | `PascalCase`                                                           |
+| Enum               | Any                |        | `PascalCase`, not plural                                               |
+| Template Parameter |                    |        | `T`, `U`, `V`, ...<br/> `TPascalCase`                                  |
+| Interface          | Any                |        | `IPascalCase`                                                          |
+| Method             | Any                | Any    | `PascalCase` <br> Prefix if boolean (eg. `HasName`, `IsCat`, etc.)     |
+| Delegate           | Any                | Any    | `PascalCase`                                                           |
+| Event              | Any                | Any    | `PascalCaseEvent`                                                      |
+| Field, property    | Public             | Any    | `camelCase`                                                            |
+| Field, property    | Private, Protected | Any    | `_camelCase`, `camelCase`                                              |
+| Constant, readonly | Any                | Any    | `PascalCase`                                                           |
+| Local Variable     |                    | Any    | `camelCase`                                                            |
+| Parameter          |                    | Any    | `camelCase`                                                            |
 
 # Modifiers
 
@@ -26,6 +26,7 @@
 Based on this article, slightly modified
 1. Only 1 class per file
 1. Things should be in order of accessibility (eg. public first, then protected, then private)
+1. Do **not** couple types with their associated variable, rather center all the types in one space
 1. Order
    - Types (classes, structs, enums, interfaces)
    - Serializable fields
